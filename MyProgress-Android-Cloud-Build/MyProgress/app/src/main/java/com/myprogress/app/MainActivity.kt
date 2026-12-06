@@ -76,7 +76,7 @@ fun MyProgressApp(prefs: android.content.SharedPreferences) {
             NavigationBar(containerColor = Panel, contentColor = White) {
                 listOf("الرئيسية", "العادات", "أموالي", "أهدافي").forEachIndexed { index, label ->
                     val icons = listOf(Icons.Default.Dashboard, Icons.Default.CheckCircle, Icons.Default.AccountBalanceWallet, Icons.Default.Flag)
-                    NavigationBarItem(selected = tab == index, onClick = { tab = index }, icon = { Icon(icons[index], null) }, label = { Text(label, fontSize = 11.sp) }, colors = NavigationBarItemDefaults.colors(selectedIconColor = Blue, selectedTextColor = Blue, indicatorColor = Blue.copy(alpha = .15), unselectedIconColor = Muted, unselectedTextColor = Muted))
+                    NavigationBarItem(selected = tab == index, onClick = { tab = index }, icon = { Icon(icons[index], null) }, label = { Text(label, fontSize = 11.sp) }, colors = NavigationBarItemDefaults.colors(selectedIconColor = Blue, selectedTextColor = Blue, indicatorColor = Blue.copy(alpha = .15f), unselectedIconColor = Muted, unselectedTextColor = Muted))
                 }
             }
         }) { padding ->
